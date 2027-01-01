@@ -3,5 +3,4 @@ classes:
   - role::workstation::developer
 
 role::workstation::developer::lock_after_minutes: 10
-role::workstation::developer::lock_laptop: testbox01.example
 common::software::mattermost::manage: true
