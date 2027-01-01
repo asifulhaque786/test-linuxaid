@@ -4,4 +4,3 @@ classes:
 
 role::workstation::developer::lock_after_minutes: 5
 role::workstation::developer::block_usb: true
-role::workstation::developer::lock_laptop: testbox01.example
