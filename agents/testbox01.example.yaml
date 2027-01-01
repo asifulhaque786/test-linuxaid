@@ -4,3 +4,4 @@ classes:
 
 role::workstation::developer::lock_after_minutes: 2
 role::workstation::developer::block_usb: true
+common::software::mattermost::manage: true
