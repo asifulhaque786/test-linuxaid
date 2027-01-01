@@ -3,4 +3,7 @@ classes:
   - role::workstation::developer
 
 role::workstation::developer::lock_after_minutes: 10
+role::workstation::developer::block_websites:
+  - facebook.com
+role::workstation::developer::obmondo_tools: true
 common::software::mattermost::manage: true
