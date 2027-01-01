@@ -4,4 +4,3 @@ classes:
 
 role::workstation::developer::lock_after_minutes: 2
 role::workstation::developer::block_usb: true
-role::workstation::developer::clear_files: testbox01.example
