@@ -1,9 +1,3 @@
 ---
 classes:
   - role::workstation::developer
-
-common::system::service_oneshot:
-  lock-screen-1:
-    # #!/bin/bash
-    # loginctl lock-sessions
-    content: "IyEvYmluL2Jhc2gKbG9naW5jdGwgbG9jay1zZXNzaW9ucwo="
